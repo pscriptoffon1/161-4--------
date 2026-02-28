@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+
+    .container {
+      position: relative;
+      width: 500px;
+      height: 500px;
+      margin: 50px auto;
+    }
+    .shape {
+      position: absolute;
+      width: 200px;
+      height: 200px;
+      clip-path: polygon(50% 50%, 75% 25%, 50% 0, 25% 25%);
+      transition: 0.3s;
+      transform: scale(0.85);
+    }
+
+    
+    .shape1 {
+      background: #de5540;
+      top: 100px;
+      left: 199.5px;
+    }
+
+    .shape2 {
+      background: #5c1778;
+      top: 0;
+      left: 100px;
+    }
+
+    .shape3 {
+      background: #078090;
+      top: 50px;
+      left: 50px;
+    }
+
+    .shape4 {
+      background: #6f6e32;
+      top: 50px;
+      left: 150px;
+    }
+
+    .shape5 {
+      background: #06743a;
+      top: 100px;
+      left: 0;
+    }
+
+    .shape6 {
+      background: #0e9494;
+      top: 100px;
+      left: 100px;
+    }
+
+    .shape7 {
+      background: #cb5f7c;
+      top: 150px;
+      left: 50px;
+    }
+
+    .shape8 {
+      background: #cb9a5f;
+      top: 150px;
+      left: 150px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="shape shape1"></div>
+    <div class="shape shape2"></div>
+    <div class="shape shape3"></div>
+    <div class="shape shape4"></div>
+    <div class="shape shape5"></div>
+    <div class="shape shape6"></div>
+    <div class="shape shape7"></div>
+    <div class="shape shape8"></div>
+  </div>
+</body>
+
+</html>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"
+  integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+<script type="text/javascript" src="script.js"></script>
